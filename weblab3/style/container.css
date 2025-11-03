@@ -1,0 +1,44 @@
+.container-border{
+    border-radius: 16px;
+    border: 1px solid black;
+    padding: 20px;
+    width: min-content;
+    height: min-content;
+    justify-content: center;
+}
+.container-input{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    margin: 0px 0px;
+    padding: 0px 0px;
+}
+.additional-container{
+    border: 1px solid black;
+    padding: 18px 50px;
+    margin: auto;
+    margin: 20px 0px;
+    color: aliceblue;
+    background-color: rgb(77, 77, 77);
+}
+button{
+    padding: 14px 100px;
+    height: 30px;
+    margin: auto;
+    margin-top: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(44, 44, 44);
+    border-color: none;
+    text-decoration: none;
+    border: 1px;
+    color: aliceblue;
+}
+* {
+  margin: 0;
+  padding: 0;
+
+}
